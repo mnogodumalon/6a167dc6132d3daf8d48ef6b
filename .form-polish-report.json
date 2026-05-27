@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Filialen": {
+      "placeholders_set": 10,
+      "defaults_keys": ["status", "eroefffnungsdatum"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten — Filialinformationen, Adresse, Manager-Daten. Keine Preise, keine Multiplikationen, keine Datums-Arithmetik."
+    },
+    "Mitarbeiter": {
+      "placeholders_set": 11,
+      "defaults_keys": ["eintrittsdatum"],
+      "computed_keys": [],
+      "reason": "Verwaltung von Mitarbeiterstammdaten. Keine applookup-Preisfelder (kein Stundensatz/Gehalt), daher keine Berechnungen sinnvoll."
+    },
+    "Öffnungszeiten": {
+      "placeholders_set": 6,
+      "defaults_keys": ["geschlossen"],
+      "computed_keys": [],
+      "reason": "Öffnungszeiten pro Filiale und Wochentag. Keine Number-Felder, Zeiten sind Text, keine Berechnungen nötig."
+    }
+  }
+}

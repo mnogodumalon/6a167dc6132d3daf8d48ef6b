@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "filialen",
+      "app_id": "6a167daa67eee9fc8b5ab214",
+      "path": "/rest/apps/6a167daa67eee9fc8b5ab214/records",
+      "allowed_fields": [
+        "strasse",
+        "name",
+        "hausnummer",
+        "postleitzahl",
+        "stadt",
+        "standort",
+        "telefon",
+        "email",
+        "webseite",
+        "manager_vorname",
+        "manager_nachname",
+        "status",
+        "eroefffnungsdatum",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Filialen — Formular"
+    },
+    {
+      "entity": "mitarbeiter",
+      "app_id": "6a167daebcf278e8725b4811",
+      "path": "/rest/apps/6a167daebcf278e8725b4811/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "geburtsdatum",
+        "telefon_ma",
+        "email_ma",
+        "position",
+        "beschaeftigungsart",
+        "eintrittsdatum",
+        "austrittsdatum",
+        "notizen_ma"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiter — Formular"
+    },
+    {
+      "entity": "oeffnungszeiten",
+      "app_id": "6a167daf9b23f828f782c121",
+      "path": "/rest/apps/6a167daf9b23f828f782c121/records",
+      "allowed_fields": [
+        "wochentag",
+        "oeffnungszeit",
+        "schliesszeit",
+        "geschlossen",
+        "sonderregelung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Öffnungszeiten — Formular"
+    }
+  ]
+}

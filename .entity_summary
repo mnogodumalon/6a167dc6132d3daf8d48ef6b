@@ -1,0 +1,5 @@
+- Filialen (filialen): strasse[string/text], name[string/text], hausnummer[string/text], postleitzahl[string/text], stadt[string/text], standort[geo], telefon[string/tel], email[string/email], webseite[string/url], manager_vorname[string/text], manager_nachname[string/text], status[lookup/radio], eroefffnungsdatum[date/date], notizen[string/textarea]
+- Mitarbeiter (mitarbeiter): vorname[string/text], nachname[string/text], geburtsdatum[date/date], telefon_ma[string/tel], email_ma[string/email], position[lookup/select], beschaeftigungsart[lookup/radio], eintrittsdatum[date/date], austrittsdatum[date/date], filiale[applookup/select], notizen_ma[string/textarea]
+  → filiale links to app_id 6a167daa67eee9fc8b5ab214
+- Öffnungszeiten (oeffnungszeiten): filiale[applookup/select], wochentag[lookup/select], oeffnungszeit[string/text], schliesszeit[string/text], geschlossen[bool], sonderregelung[string/textarea]
+  → filiale links to app_id 6a167daa67eee9fc8b5ab214

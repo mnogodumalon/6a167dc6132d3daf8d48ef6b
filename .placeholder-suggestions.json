@@ -1,0 +1,36 @@
+{
+  "FilialenDialog.tsx": {
+    "strasse":            "z. B. Bahnhofstraße",
+    "name":               "z. B. Café am Markt",
+    "hausnummer":         "z. B. 42",
+    "postleitzahl":       "z. B. 10115",
+    "stadt":              "z. B. Berlin",
+    "email":              "z. B. mail@cafe-berlin.de",
+    "webseite":           "z. B. www.cafe-berlin.de",
+    "manager_vorname":    "z. B. Max",
+    "manager_nachname":   "z. B. Müller",
+    "status":             "Wähle einen Status",
+    "eroefffnungsdatum":  "Wann eröffnet?"
+  },
+  "MitarbeiterDialog.tsx": {
+    "vorname":            "z. B. Anna",
+    "nachname":           "z. B. Schmidt",
+    "geburtsdatum":       "Wann geboren?",
+    "telefon_ma":         "z. B. +49 30 123456",
+    "email_ma":           "z. B. anna@example.de",
+    "position":           "Wähle eine Position",
+    "beschaeftigungsart": "z. B. Vollzeit",
+    "eintrittsdatum":     "Wann anfangen?",
+    "austrittsdatum":     "Wann ausscheiden?",
+    "filiale":            "Welche Filiale?",
+    "notizen_ma":         "Besonderheiten, Talente, Allergien..."
+  },
+  "OeffnungszeitenDialog.tsx": {
+    "filiale":            "Welche Filiale?",
+    "wochentag":          "Welcher Wochentag?",
+    "geschlossen":        "An diesem Tag geschlossen?",
+    "oeffnungszeit":      "z. B. 06:00",
+    "schliesszeit":       "z. B. 20:00",
+    "sonderregelung":     "Besonderheiten, Feiertage, Änderungen..."
+  }
+}
